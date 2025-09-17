@@ -1,0 +1,37 @@
+{
+  "name": "@sbddesign/voltage-payments-sdk",
+  "version": "1.0.0",
+  "description": "TypeScript SDK for Voltage Payments API",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsc --watch",
+    "demo": "ts-node demo/demo.ts",
+    "prepublishOnly": "npm run build"
+  },
+  "keywords": [
+    "voltage",
+    "payments",
+    "lightning",
+    "bitcoin",
+    "sdk",
+    "typescript"
+  ],
+  "author": "SBD Design",
+  "license": "MIT",
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "@types/uuid": "^9.0.0",
+    "ts-node": "^10.9.0",
+    "typescript": "^5.0.0"
+  },
+  "dependencies": {
+    "axios": "^1.6.0",
+    "dotenv": "^16.3.0",
+    "uuid": "^9.0.0"
+  },
+  "files": [
+    "dist/**/*"
+  ]
+}
